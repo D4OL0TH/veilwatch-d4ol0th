@@ -1,5 +1,8 @@
 # VEILWATCH D4OL0TH
-https://d4ol0th.github.io/veilwatch-d4ol0th/
+
+**日本語**
+
+🔗 **https://d4ol0th.github.io/veilwatch-d4ol0th/**
 
 日本・台湾周辺の中国・ロシア軍機／艦艇の動きを、公開情報（OSINT）から地図上に整理して見られる単一HTMLのビューアです。
 
@@ -38,6 +41,21 @@ https://d4ol0th.github.io/veilwatch-d4ol0th/
 
 本アプリは公開情報から独自に作成したもので、上記の各機関とは関係がなく、承認・推奨を受けたものではありません。
 
+## 免責事項
+
+- 本アプリは現状のまま（as is）提供するもので、内容の正確性・完全性・最新性・特定目的への適合性について、いかなる保証もしません。
+- 本アプリの利用、または利用できなかったことによって生じたいかなる損害・不利益（直接・間接を問いません）についても、VEILWATCH D4OL0TH は一切の責任を負いません。**本アプリの利用は、利用者ご自身の判断と責任で行ってください。**
+- 本アプリの情報をもとにした判断・行動・発信の結果についても、同様に責任を負いません。
+- 本アプリからリンクしている外部サイトの内容や、ニュースティッカーの取得に使う外部サービスについても、責任を負いません。
+- 本アプリは予告なく変更・停止・削除することがあります。
+
+## 利用規約・ライセンス
+
+**All rights reserved.** オープンソースではありません。閲覧・リンク・出典を明記したスクリーンショットの利用は自由ですが、ファイルの転載・再配布・改変・商用利用・データの抽出公開は禁止しています。詳しくは [利用規約（TERMS.md）](TERMS.md) と [LICENSE](LICENSE) をご覧ください。
+
+第三者の素材（上表）は、それぞれの元のライセンスに従います。
+
+-------------------------
 
 
 # VEILWATCH D4OL0TH
@@ -86,6 +104,16 @@ These are also available in the app via the **© CREDITS** button at the bottom 
 
 This app was made independently from open sources. It is not affiliated with, or endorsed by, any of the agencies or organizations above.
 
-## License
+## Disclaimer
 
-Not yet specified.
+- The App is provided "as is", without any warranty of accuracy, completeness, timeliness, or fitness for a particular purpose.
+- VEILWATCH D4OL0TH accepts no liability for any loss or damage, direct or indirect, arising from the use of, or inability to use, the App. **You use the App at your own risk and on your own judgment.**
+- The same applies to any decision, action, or publication based on information from the App.
+- VEILWATCH D4OL0TH is not responsible for the content of external sites linked from the App, or for the external services used to fetch the news ticker.
+- The App may be changed, suspended, or removed without notice.
+
+## Terms of use and license
+
+**All rights reserved.** This is not open source. Viewing, linking, and screenshots with credit are allowed; republishing, redistributing, modifying, commercial use, and extracting the data are prohibited. See the [Terms of Use (TERMS.en.md)](TERMS.en.md) and [LICENSE](LICENSE).
+
+Third-party materials (table above) remain under their original licenses.
