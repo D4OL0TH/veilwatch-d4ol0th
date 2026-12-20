@@ -41,7 +41,7 @@
 
 # VEILWATCH D4OL0TH
 
-[日本語](README.md) | **English**
+**English**
 
 🔗 **https://d4ol0th.github.io/veilwatch-d4ol0th/**
 
