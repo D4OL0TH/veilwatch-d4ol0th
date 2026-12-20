@@ -37,6 +37,54 @@
 
 本アプリは公開情報から独自に作成したもので、上記の各機関とは関係がなく、承認・推奨を受けたものではありません。
 
-## ライセンス
 
-未設定です（公開者が決めて `LICENSE` を追加してください）。
+
+# VEILWATCH D4OL0TH
+
+[日本語](README.md) | **English**
+
+🔗 **https://d4ol0th.github.io/veilwatch-d4ol0th/**
+
+A single-file HTML viewer that maps Chinese and Russian military aircraft and ship activity around Japan and Taiwan, compiled from open-source information (OSINT).
+
+It digitizes and plots:
+
+- Taiwan Ministry of National Defense (MND) daily PLA activity releases (from 2020-09-19)
+- Japan Ministry of Defense / Joint Staff press releases (from 2020)
+
+No server is required. Open `index.html` in a browser and it runs.
+
+## Usage
+
+- If published on GitHub Pages, just open the URL above.
+- To run locally, download `index.html` and open it in a browser (Chrome recommended).
+- The boot screen can be skipped with a click, a tap, or any key.
+- The UI language follows your browser setting (Japanese, English, Korean, Traditional Chinese, Simplified Chinese).
+
+## Caveats
+
+- Tracks and activity areas are **approximate positions** read from official diagrams. They are not actual flight paths.
+- Taiwan MND publishes ship counts only (no tracks). Japan MOD releases cover only publicly announced cases, not every flight or voyage.
+- The data may contain misreadings or extraction errors. For any important use, always check the primary sources listed below.
+
+## Sources and credits
+
+These are also available in the app via the **© CREDITS** button at the bottom right.
+
+| Source | Content | Terms |
+|---|---|---|
+| Taiwan MND PLA activity releases (www.mnd.gov.tw) | Releases and diagrams, digitized (modified) | OGDL-Taiwan-1.0 |
+| Taiwan Strait Watch | Activity areas and daily counts, Sep 2020–2024 (modified) | CC BY 4.0 |
+| Taiwan ADIZ Violations Database (Gerald C. Brown / Ben Lewis) | Daily counts before Oct 2023 | — |
+| Japan MOD / Joint Staff website (https://www.mod.go.jp/js/) | Press release diagrams, digitized and modified | Government of Japan Standard Terms of Use 2.0 |
+| Wikimedia Commons | Photos of aircraft and ship types (44 items; authors and licenses in [PHOTO_CREDITS.md](PHOTO_CREDITS.md) and under each photo in the app) | Public Domain / CC BY |
+| armsnet.app | Specification text for 47 types (mostly referencing U.S. Army TRADOC G-2 ODIN / Worldwide Equipment Guide) | As stated on each page |
+| Natural Earth | Coastlines and borders | Public Domain |
+| Google News RSS | Ticker headlines (rights belong to each publisher) | — |
+| D3.js v7.9.2 (Copyright 2010-2026 Mike Bostock) | Rendering library | ISC License |
+
+This app was made independently from open sources. It is not affiliated with, or endorsed by, any of the agencies or organizations above.
+
+## License
+
+Not yet specified.
