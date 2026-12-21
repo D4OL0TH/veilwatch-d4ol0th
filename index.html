@@ -5477,7 +5477,7 @@ function buildLegend(){
     '<div class="barRow"><span>'+k+'</span><span class="bar"><i style="width:'
     +Math.round(byShip[k]/maxShip*100)+'%;background:'+SHIP_COLOR[k]+'"></i></span><span>'
     +byShip[k]+'</span></div>').join('')
-  +(twShipLatest?'<div class="period">台湾発表 艦艇隻数（'+twShipLatest.announcedDate+'）軍艦 '+twShipLatest.ships+'隻'+(twShipLatest.officialShips!=null?' / 公務船 '+twShipLatest.officialShips+'隻':'')+'（隻数のみ）</div>':'')
+  +(twShipLatest?'<div class="period">台湾発表 艦艇隻数（'+twShipLatest.announcedDate+'）軍艦 '+twShipLatest.ships+'隻'+(twShipLatest.officialShips!=null?' / 公務船 '+twShipLatest.officialShips+'隻':'')+(twShipLatest.balloons!=null?' / 気球 '+twShipLatest.balloons+'顆':'')+'（隻数のみ）</div>':'')
  // v159: wrap aircraft/ships sections, apply display mode, settings bar
  const _secs=[...dash.querySelectorAll('.dashSec')];
  _secs.forEach((sec,i)=>{
