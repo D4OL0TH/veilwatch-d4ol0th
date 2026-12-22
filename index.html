@@ -2165,7 +2165,7 @@ body.fxOff .edgeGlitch,body.panning .edgeGlitch{animation:none}
 <div class="b-vig"></div><div class="b-shade"></div><div class="b-scan"></div>
 <div class="b-ui">
  <div class="b-cols"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
- <div class="b-band"><span>VW-228</span><em>■ UNCLASSIFIED // OPEN SOURCE // REL PUBLIC ■</em><span class="x">SECURE CHANNEL</span></div>
+ <div class="b-band"><span>VW-229</span><em>■ UNCLASSIFIED // OPEN SOURCE // REL PUBLIC ■</em><span class="x">SECURE CHANNEL</span></div>
  <div class="b-col l">
   <div class="b-pan p1"><div class="b-ph"><span class="n">01</span><span class="t">SUBSYSTEMS</span><span class="s" id="bS1">CHECK</span></div><div class="b-pb"><div class="b-sys" data-a="200" data-b="520"><span class="ind"></span><span>GEO.NE-10M</span><span class="seg"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></span><b>STBY</b></div><div class="b-sys" data-a="380" data-b="800"><span class="ind"></span><span>AIRSPACE.ADIZ</span><span class="seg"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></span><b>STBY</b></div><div class="b-sys" data-a="520" data-b="900"><span class="ind"></span><span>MEDIAN.LINE</span><span class="seg"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></span><b>STBY</b></div><div class="b-sys" data-a="700" data-b="1450"><span class="ind"></span><span>TRACK.ARCHIVE</span><span class="seg"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></span><b>STBY</b></div><div class="b-sys" data-a="860" data-b="1600"><span class="ind"></span><span>OCR.EXTRACT</span><span class="seg"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></span><b>STBY</b></div><div class="b-sys" data-a="1050" data-b="1900"><span class="ind"></span><span>EVENT.FEED</span><span class="seg"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></span><b>STBY</b></div><div class="b-sys" data-a="1500" data-b="2350"><span class="ind"></span><span>RENDER.CORE</span><span class="seg"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></span><b>STBY</b></div></div></div>
   <div class="b-pan p2"><div class="b-ph"><span class="n">02</span><span class="t">OPERATOR AUTH</span><span class="s" id="bS2">PENDING</span></div><div class="b-pb b-auth"><div class="b-key" id="bKey"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></div>
@@ -2250,7 +2250,7 @@ body.fxOff .edgeGlitch,body.panning .edgeGlitch{animation:none}
   cam.yaw=(-22+22*eo(seg(t,0,2.6)))*Math.PI/180;
   var base=Math.min(W,H)/(W>760?16.5:12);
   cam.s=base*(0.86+0.16*eo(seg(t,0,2.6))+0.10*k);
-  cam.cx=W*(W>760?.56:.5);cam.cy=H*(.5+0.08*(1-k));cam.D=Math.max(W,H)*1.15;
+  cam.cx=W*(W>760?.56:.5);cam.cy=H*(.40+0.08*(1-k));cam.D=Math.max(W,H)*1.15;
   cam.cs=Math.cos(cam.yaw);cam.sn=Math.sin(cam.yaw);cam.ct=Math.cos(cam.tilt);cam.st=Math.sin(cam.tilt);
  }
  var out=[0,0,0];
